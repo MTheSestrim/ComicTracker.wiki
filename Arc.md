@@ -28,6 +28,6 @@ Arcs are continuous storylines that extend across several comic book issues. Exa
   * Characters Arcs: Has an additional property that shows if a characters is a main character in an arc, which gives them a priority over others when displayed.
 * Genres: One arc can be of several different genres.
 
-# Relationships Diagram
+# Relationship Diagram
 
 ![ArcDiagram](https://github.com/MTheSestrim/ComicTracker/blob/main/DiagramImages/ArcDiagram.png)
