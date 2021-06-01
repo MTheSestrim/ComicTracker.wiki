@@ -1,0 +1,33 @@
+# Summary
+
+Arcs are continuous storylines that extend across several comic book issues. Examples would be the [Golden Age Arc](https://berserk.fandom.com/wiki/Golden_Age_Arc) from Berserk, [Batman: A Death in the Family](https://en.wikipedia.org/wiki/Batman:_A_Death_in_the_Family), [Kraven's Last Hunt](https://en.wikipedia.org/wiki/Fearful_Symmetry:_Kraven%27s_Last_Hunt).
+
+# Entity Info
+
+* Number: The number of the arc relative to all previous arcs featured in a series. In the above example, the Golden Age arc in Berserk is the 2nd arc of the series; it is preceeded by the Black Swordsman Arc.
+* Title: The name of the arc
+
+## Relationships
+
+### One-to-Many
+
+* Issues: One arc extends across several issues, while an issue can only be a part of one arc.
+
+### Many-to-One
+
+* Series: An arc can only be a part of one series.
+
+### Many-to-Many
+
+* Arc: One arc could extend across several volumes. In the same vein, one volume could feature several (2 at most usually) arcs.
+  * ArcVolume: Exists due to a necessity to configure deletion behaviour.
+* Publishers: One arc could have its contents published by several different publishers. Translated arcs have different publishers across countries. There is also the possibility that a series might switch publishers mid-arc, though this is extremely rare.
+* Writers: One arc can have several writers working on it, or the writers can change at some point in its progress.
+* Artists: One arc can have several artists working on it, or the artists can change at some point in its progress.
+* Characters: One arc hosts several different characters.
+  * Characters Arcs: Has an additional property that shows if a characters is a main character in an arc, which gives them a priority over others when displayed.
+* Genres: One arc can be of several different genres.
+
+# Relationships Diagram
+
+!(ArcDiagram)[DiagramImages/ArcDiagram.png]
