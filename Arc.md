@@ -30,4 +30,4 @@ Arcs are continuous storylines that extend across several comic book issues. Exa
 
 # Relationships Diagram
 
-![ArcDiagram](DiagramImages/ArcDiagram.png)
+![ArcDiagram](https://github.com/MTheSestrim/ComicTracker/blob/main/DiagramImages/ArcDiagram.png)
