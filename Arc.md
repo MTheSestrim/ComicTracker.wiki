@@ -19,7 +19,7 @@ Arcs are continuous storylines that extend across several comic book issues. Exa
 
 ### Many-to-Many
 
-* Arc: One arc could extend across several volumes. In the same vein, one volume could feature several (2 at most usually) arcs.
+* Volume: One arc could extend across several volumes. In the same vein, one volume could feature several (2 at most usually) arcs.
   * ArcVolume: Exists due to a necessity to configure deletion behaviour.
 * Publishers: One arc could have its contents published by several different publishers. Translated arcs have different publishers across countries. There is also the possibility that a series might switch publishers mid-arc, though this is extremely rare.
 * Writers: One arc can have several writers working on it, or the writers can change at some point in its progress.
