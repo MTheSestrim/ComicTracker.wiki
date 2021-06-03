@@ -6,6 +6,7 @@ Arcs are continuous storylines that extend across several comic book issues. Exa
 
 * Number: The number of the arc relative to all previous arcs featured in a series. In the above example, the Golden Age arc in Berserk is the 2nd arc of the series; it is preceeded by the Black Swordsman Arc.
 * Title: The name of the arc. Optional property, as arcs might not be named, though this is rather rare.
+* CoverPath: String containing the URL to the image resource representing the arc. Could be a volume cover containing the specific arc, an iconic image from it etc.
 
 ## Relationships
 
