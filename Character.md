@@ -6,6 +6,7 @@ Characters are the entities that drive the plot in a story. Examples include [Gu
 
 * Name: The name of the character.
 * First Appearance: The first appearance of a character in media. As they could have appeared in media outside of comic books, this is simply a string.
+* Description: Brief description of a character - their background, goals, relationships etc. (no spoilers)
 
 ## Relationships
 
