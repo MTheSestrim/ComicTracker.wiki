@@ -4,7 +4,7 @@ Genres are terms with which we categorize different works of art that share cert
 
 # Entity Info
 
-* Name: The name of the genre
+* Name: The name of the genre.
 
 ## Relationships
 
