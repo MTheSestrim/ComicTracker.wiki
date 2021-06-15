@@ -29,4 +29,4 @@ Issues are singular releases of comic books, similar to episodes in the TV mediu
 
 # Relationship Diagram
 
-![ArcDiagram](https://github.com/MTheSestrim/ComicTracker/blob/main/DiagramImages/ArcDiagram.png)
+![IssueDiagram](https://github.com/MTheSestrim/ComicTracker/blob/main/DiagramImages/IssueDiagram.png)
