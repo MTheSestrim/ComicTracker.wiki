@@ -1,0 +1,1 @@
+Entity as a term in this project is used to refer to Issues, Volumes, Arcs, and Series. Not to be confused with the general term related to EF Core.
