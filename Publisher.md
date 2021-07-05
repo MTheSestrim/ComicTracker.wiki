@@ -18,7 +18,9 @@ Publishers have the task of getting a comic book to the hands of readers, whethe
 * Series: One publisher could publish several series and one series could have several publishers (most commonly in the case of translations).
 * Arcs: One publisher could publish several arcs and one arc could have several publishers (most commonly in the case of translations).
 * Volumes: One publisher could publish several volumes and one volume could have several publishers (most commonly in the case of translations).
+  * PublisherVolume: Has an additional property with optional release date that shows when the specific publisher released the volume.
 * Issues: One publisher could publish several issues and one issue could have several publishers (most commonly in the case of translations).
+  * PublisherIssue: Has an additional property with optional release date that shows when the specific publisher released the volume.
 
 # Relationship Diagram
 
