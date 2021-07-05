@@ -27,7 +27,7 @@ Arcs are continuous storylines that extend across several comic book issues. Exa
 * Writers: One arc can have several writers working on it, or the writers can change at some point in its progress. Writers can work on many different arcs.
 * Artists: One arc can have several artists working on it, or the artists can change at some point in its progress. Artists can work on many different arcs.
 * Characters: One arc hosts several different characters. Characters can appear across arcs.
-  * Characters Arcs: Has an additional property that shows if a character is a main character in an arc, which gives them a priority over others when displayed.
+  * CharactersArcs: Has an additional property that shows if a character is a main character in an arc, which gives them a priority over others when displayed.
 * Genres: One arc can be of several different genres.
 
 # Relationship Diagram
