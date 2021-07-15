@@ -4,7 +4,7 @@ The BaseSeriesRelatedModel applies to Issues, Volumes, and Arcs - models related
 
 # Entity Info
 
-* <TKey>: BaseSeriesRelatedModel inherits from provided BaseDeletableModel<TKey>, which needs a generic TKey to be specified. For series related models, this is treated as an int, though I've left it as generic for better adaptability.
+* \<TKey>\: BaseSeriesRelatedModel inherits from provided BaseDeletableModel<TKey>, which needs a generic TKey to be specified. For series related models, this is treated as an int, though I've left it as generic for better adaptability.
 * Number: The concurrent release number of said model, e.g. issue #186, second arc, third volume. More info in specific model implementation.
 
 ## Relationships
