@@ -29,6 +29,8 @@ A volume is a collection of several comic book issues. Examples would be the [Vo
 * Characters: One volume hosts several different characters. Characters can appear across volumes.
   * CharactersArcs: Has an additional property that shows if a character is a main character in an volume, which gives them a priority over others when displayed.
 * Genres: One volume can be of several different genres.
+* User: Many users can collect a volume in lists.
+  * UserArc: Has an optional score property that allows users to rate volumes.
 
 # Relationship Diagram
 
