@@ -26,6 +26,8 @@ Issues are singular releases of comic books, similar to episodes in the TV mediu
 * Characters: One issue hosts several different characters. Characters can appear in many different issues.
   * CharactersIssues: Has an additional property that shows if a character is a main character in an issue, which gives them a priority over others when displayed.
 * Genres: One issue can be of several different genres.
+* User: Many users can collect an issue in lists.
+  * UserArc: Has an optional score property that allows users to rate issues.
 
 # Relationship Diagram
 
