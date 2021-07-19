@@ -25,6 +25,8 @@ Series are the central entity of the ComicTracker application. It represents a s
 * Characters: One series hosts several different characters. Characters can appear across series. Very common in superhero comic books; Batman has many of his own titles, as well as cameoing in many other superheroes' titles.
   * CharactersSeries: Has an additional property that shows if a character is a main character in a series, which gives them a priority over others when displayed.
 * Genres: One series can be of several different genres.
+* User: Many users can collect a series in lists.
+  * UserArc: Has an optional score property that allows users to rate series.
 
 # Relationship Diagram
 
