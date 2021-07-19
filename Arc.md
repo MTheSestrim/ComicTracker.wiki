@@ -29,6 +29,8 @@ Arcs are continuous storylines that extend across several comic book issues. Exa
 * Characters: One arc hosts several different characters. Characters can appear across arcs.
   * CharactersArcs: Has an additional property that shows if a character is a main character in an arc, which gives them a priority over others when displayed.
 * Genres: One arc can be of several different genres.
+* User: Many users can collect an arc in lists.
+  * UserArc: Has an optional score property that allows users to rate arcs.
 
 # Relationship Diagram
 
